@@ -5,7 +5,7 @@ cask "studiozio-mastering-suite" do
   # version.csv.first is the version the plug-in reports, version.csv.second is
   # whatever the tag puts after it.
   version "2.1.1,install-fix-2026.09.11"
-  sha256 "b054098c4f6565e5e469efd41554425d468830a001c9d4c531e72ab8c50f4cf1"
+  sha256 "92ab00f7307ad1458d316beaca1eac0b4194df0494392c64c591e54e32812cff"
 
   url "https://github.com/StudioZIO/StudioZIO-Releases/releases/download/mastering-suite-v#{version.csv.first}-#{version.csv.second}/StudioZIO-Mastering-Suite-#{version.csv.first}.pkg"
   name "StudioZIO Mastering Suite"

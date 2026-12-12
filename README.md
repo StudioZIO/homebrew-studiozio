@@ -69,10 +69,10 @@ each product page, and every cask file carries its own. To check by hand:
 
 ```sh
 shasum -a 256 StudioZIO-Mastering-Suite-2.1.1.pkg
-# b054098c4f6565e5e469efd41554425d468830a001c9d4c531e72ab8c50f4cf1
+# 92ab00f7307ad1458d316beaca1eac0b4194df0494392c64c591e54e32812cff
 
 shasum -a 256 StudioZIOTempoDelay-v4.0.3-macOS-arm64.pkg
-# 6ba310fadf4435a2929675035298b27da534d7215e2370c6b50075ab52d60330
+# 966e033790497eb410230b75eb9365060a3acbeb00fd003a7e5eb16fccd98a16
 ```
 
 ## Links

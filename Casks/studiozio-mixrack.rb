@@ -1,6 +1,6 @@
 cask "studiozio-mixrack" do
   version "1.0.0"
-  sha256 "9452403bf1150bd4188cbfe550f1ad0840087c68fe0b56f5036f08e17b4a4fda"
+  sha256 "1c34b131689a54c40144e789faaee96f4abcf0d1caa1a45261e17af091a202ff"
 
   url "https://github.com/StudioZIO/StudioZIO-Releases/releases/download/mixrack-v#{version}/StudioZIO-Mixrack-#{version}.pkg"
   name "StudioZIO Mixrack"

@@ -4,7 +4,7 @@ cask "studiozio-tempo-delay" do
   # superseded 4.1.0 clean-packaging and 4.0.1 AAX releases carry build labels,
   # so the anchored livecheck pattern below does not match them.
   version "4.0.3"
-  sha256 "6ba310fadf4435a2929675035298b27da534d7215e2370c6b50075ab52d60330"
+  sha256 "966e033790497eb410230b75eb9365060a3acbeb00fd003a7e5eb16fccd98a16"
 
   url "https://github.com/StudioZIO/StudioZIO-Releases/releases/download/tempo-delay-v#{version}/StudioZIOTempoDelay-v#{version}-macOS-arm64.pkg"
   name "StudioZIO Tempo Delay"
