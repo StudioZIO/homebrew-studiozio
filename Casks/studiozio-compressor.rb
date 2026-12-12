@@ -4,7 +4,7 @@ cask "studiozio-compressor" do
   # package. version.csv.first is the version the plug-in reports,
   # version.csv.second is whatever the tag puts after it.
   version "1.0.0,clean-packaging-2026.09.16"
-  sha256 "96c9d4cccefc918ffef47b094464da901be742778b4fc6e97145ddcfa11d37bc"
+  sha256 "4e179204c3ab05de2890f9f56040fbb26b6f0e8e4cc7311f07f0e8c7733e3649"
 
   url "https://github.com/StudioZIO/StudioZIO-Releases/releases/download/compressor-v#{version.csv.first}-#{version.csv.second}/StudioZIO-Compressor-#{version.csv.first}.pkg"
   name "StudioZIO Compressor"

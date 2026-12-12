@@ -1,6 +1,6 @@
 cask "studiozio-inflator" do
   version "1.0.0"
-  sha256 "c138a979cb80bd04b755ab4c308a1b0dc8ccad518d6483076e2b8a3ba05fabde"
+  sha256 "e5366faba0a057941c8701ac1b91d9167e6c83519438d5e49573b5e4af9d31bb"
 
   url "https://github.com/StudioZIO/StudioZIO-Releases/releases/download/inflator-v#{version}/StudioZIO-Inflator-#{version}.pkg"
   name "StudioZIO Inflator"

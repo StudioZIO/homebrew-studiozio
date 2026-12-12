@@ -1,6 +1,6 @@
 cask "studiozio-de-esser" do
   version "1.0.0"
-  sha256 "698a5c45dc530b97bd4fc3c9f6e401bf4cbb414a435ff1d4235f6afa66e661f2"
+  sha256 "1577b546739699bae459a1231af08ed3c53a248305c4ad0d61e4ee2de3c5a8b0"
 
   url "https://github.com/StudioZIO/StudioZIO-Releases/releases/download/deesser-v#{version}/StudioZIO-De-Esser-#{version}.pkg"
   name "StudioZIO De-Esser"

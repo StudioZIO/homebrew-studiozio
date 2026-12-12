@@ -1,6 +1,6 @@
 cask "studiozio-everything" do
   version "1.0.3"
-  sha256 "71b1f432463cc3659d2e810c7300282ac17b391cfd265c8eb461f80af08a1436"
+  sha256 "bbcbe2c952ea799fe47ac102ad2e65f09c15404a12480d73451e422056296e40"
 
   url "https://github.com/StudioZIO/StudioZIO-Releases/releases/download/everything-v#{version}/StudioZIO-Everything-#{version}.pkg"
   name "StudioZIO Everything"

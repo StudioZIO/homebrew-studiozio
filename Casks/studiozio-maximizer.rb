@@ -1,6 +1,6 @@
 cask "studiozio-maximizer" do
   version "1.0.3"
-  sha256 "d589be77a2d72355a86a2bd2b7d5ea70dcd9d2b5871ec61c6960e5754abecc50"
+  sha256 "cbe3f7c076e5fffe807be14d462ac208dfcebbbccbdf8753184b2a2a525ea63f"
 
   url "https://github.com/StudioZIO/StudioZIO-Releases/releases/download/maximizer-v#{version}/StudioZIO-Maximizer-#{version}.pkg"
   name "StudioZIO Maximizer"
